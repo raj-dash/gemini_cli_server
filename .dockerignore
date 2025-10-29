@@ -1,0 +1,25 @@
+.venv/
+env/
+venv/
+
+# Ignore Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore editor config files
+*.swp
+*.swo
+*.idea/
+.vscode/
+
+# Ignore system files
+.DS_Store
+Thumbs.db
+
+# Ignore environment files
+# temporarily not ignoring env files for the sake of my sanity
+
+# Ignore logs
+*.log 
